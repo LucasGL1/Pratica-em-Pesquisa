@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['Code', 'Date', 'Due', 'Prod']
+
+roboflow:
+  workspace: gabriels-workspace
+  project: pratica-em-pesquisa
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/gabriels-workspace/pratica-em-pesquisa/dataset/3
